@@ -95,16 +95,22 @@ main {
   box-shadow: 0 12px 38px rgba(0, 0, 0, .38);
 }
 
+
 .game-frame {
   position: absolute;
-  inset: 0 auto 0 0;
+  top: 0;
+  left: 0;
   display: block;
-  width: 142%;
+  width: 100%;
   max-width: none;
   height: 100%;
   border: 0;
   background: #000;
+
+  transform: scaleX(1.43);
+  transform-origin: top left;
 }
+
 
 .below-game {
   width: min(100%, 1050px);
@@ -177,9 +183,6 @@ a:focus-visible {
     border-radius: 10px;
   }
 
-  .game-frame {
-    width: 142%;
-  }
 
   .below-game {
     margin-top: 22px;
